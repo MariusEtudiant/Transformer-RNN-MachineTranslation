@@ -1,12 +1,12 @@
-# English → French translation: from a character RNN to a Transformer (PyTorch)
+# English to French translation: from a character RNN to a Transformer (PyTorch)
 
 Three steps toward a neural translator, each built from scratch in PyTorch and tracked in
 Weights & Biases:
 
 1. **Character-level sequence-to-sequence RNN**, as a baseline.
 2. **Subword tokenisation** with SentencePiece (BPE, 5,000 tokens per language), trained on a
-   10,000-sentence sample of an English–French corpus of Canadian government web pages.
-3. **Encoder–decoder Transformer** (`nn.Transformer`, multi-head attention), with greedy and
+   10,000-sentence sample of an English-French corpus of Canadian government web pages.
+3. **Encoder-decoder Transformer** (`nn.Transformer`, multi-head attention), with greedy and
    top-p (nucleus) sampling decoding.
 
 ## Results
